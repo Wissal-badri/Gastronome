@@ -1,0 +1,12 @@
+{
+  "country": "England",
+  "recipes": [
+    {
+      "name": "Clotted Cream Ice Cream",
+      "category": "Sweet Dishes",
+      "desc": "Rich and creamy traditional English ice cream.",
+      "image": "assets/England/ClottedcreamEN.png",
+      "fullRecipe": "Traditional Clotted Cream Ice Cream\nThis recipe uses a \"custard base\" (crème anglaise) to match the richness of the cream. \n\nIngredients\n- Clotted Cream: 227g (one standard jar, like Rodda's Classic Clotted Cream).\n- Whole Milk: 300ml.\n- Double Cream (Heavy Cream): 100ml.\n- Egg Yolks: 4 large (fresh and golden).\n- Golden Caster Sugar: 100g.\n- Vanilla: 1 vanilla pod (seeds scraped) or 1 tsp high-quality vanilla bean paste. \n\nInstructions\n1. Infuse the Milk\nIn a saucepan, combine the milk, double cream, and the vanilla seeds/pod. Bring to a gentle simmer over medium heat (do not let it boil). Once simmering, remove from heat. \n\n2. Whisk the Yolks\nIn a separate large bowl, whisk the egg yolks and sugar together until the mixture is pale, thick, and leaves a \"ribbon\" trail when you lift the whisk. \n\n3. Temper the Eggs\nSlowly pour the hot milk mixture into the egg yolks in a thin stream, whisking constantly to prevent the eggs from scrambling. \n\n4. Thicken the Custard\nPour the mixture back into a clean saucepan. Cook over low heat, stirring continuously with a wooden spoon or spatula. The custard is ready when it is thick enough to coat the back of the spoon (about 75-80°C). Do not boil. \n\n5. Add the \"Magic\" Ingredient\nRemove from heat and discard the vanilla pod. While the custard is still warm, whisk in the Clotted Cream until completely melted and incorporated. This creates an incredibly smooth texture. \n\n6. Chill and Churn\n- Cooling: Place the bowl in an ice bath to cool quickly, then refrigerate for at least 4 hours (ideally overnight).\n- Churning: Pour the chilled mixture into your ice cream maker and churn according to the manufacturer's instructions (usually 20-30 minutes).\n- Freezing: Transfer to a container and freeze for 2-3 hours for a \"firm\" scoop. \n\nPro Tips for the Best Result\n- No Ice Cream Maker? Pour the mixture into a shallow container. Freeze for 1 hour, take it out and whisk vigorously to break up ice crystals. Repeat this every hour for 4 hours.\n- Serving: Serve with fresh strawberries or a warm fruit crumble. The fat content is very high, so it is best enjoyed in small, decadent portions."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "country": "Canada",
+  "recipes": [
+    {
+      "name": "Beef Meat Pie",
+      "category": "Salty Dishes",
+      "desc": "Quebec Style Beef Meat Pie with grated potato.",
+      "image": "assets/Canada/PateViandeHacheeCA.png",
+      "fullRecipe": "Beef Meat Pie Recipe (Quebec Style)\nThis version uses 100% beef. Since beef is leaner than the traditional pork-beef blend, a grated potato is added to ensure the filling remains moist.\n\nIngredients\nMeat: 2 lbs (900g) ground beef (choose \"medium\" instead of \"extra-lean\" for better moisture).\nVegetables: 1 large onion (finely chopped), 2 cloves garlic (minced), and 1 large russet potato (peeled and finely grated).\nSpices: 1 tsp salt, ½ tsp black pepper, ½ tsp ground cinnamon, ¼ tsp ground cloves, and ¼ tsp ground nutmeg or allspice.\nLiquid: ¾ cup beef broth (low sodium).\nPastry: 2 sheets of all-butter pie crust (top and bottom).\nGlaze: 1 egg yolk beaten with 1 tbsp of water.\n\nInstructions\n1. Cook the Filling: In a large pot over medium heat, cook the ground beef with the onion and garlic. Break the meat into very small crumbles with a wooden spoon as it browns.\n2. Season: Once the beef is cooked, drain about 80% of the rendered fat (leave a little for flavor). Stir in the grated potato, salt, pepper, cinnamon, cloves, and nutmeg.\n3. Simmer: Pour in the beef broth. Reduce heat to low and simmer for about 20–25 minutes. The potato will break down and act as a binder, creating a thick, moist texture.\n4. Cooling (Essential): Remove from heat and let the mixture cool completely. Putting hot meat directly on the dough will make the crust soggy.\n5. Assemble: Preheat your oven to 400°F (200°C). Line a 9-inch pie plate with the bottom crust. Fill with the cooled beef mixture.\n6. Seal: Place the top crust over the meat. Trim and crimp the edges to seal tightly. Cut 3 or 4 slits in the top to let steam escape. Brush the entire top with the egg yolk glaze.\n7. Bake: Bake for 35 to 45 minutes on the middle rack until the crust is golden brown.\n\nQuick Tips\nTexture: If the meat looks too dry after simmering, add 2–3 tablespoons of broth before assembling.\nSide Dish: In Quebec, this is classically served with green tomato ketchup or a side of mashed potatoes."
+    }
+  ]
+}

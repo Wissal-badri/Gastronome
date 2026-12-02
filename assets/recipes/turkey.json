@@ -1,0 +1,12 @@
+{
+  "country": "Turkey",
+  "recipes": [
+    {
+      "name": "Antakya Künefesi",
+      "category": "Sweet Dishes",
+      "desc": "Crispy cheese-filled dessert soaked in sweet syrup.",
+      "image": "assets/Turkey/AntakyakünefesiTUR.png",
+      "fullRecipe": "Antakya Künefesi Recipe\nIngredients\nPastry: 500g fresh Kadayıf (shredded phyllo dough).\nCheese: 300g Antakya Künefe cheese (unsalted, melting cheese). Substitute: Unsalted Mozzarella or Dil Peyniri.\nFat: 200g Unsalted butter (melted) + 1 tbsp Grape molasses (pekmez) for the pan coating.\nSyrup (Sherbet): 2 cups sugar, 2 cups water, and a few drops of lemon juice.\nGarnish: Ground Pistachios and optionally Kaymak (clotted cream). \n\nInstructions\n1. Prepare the Syrup (Make first to allow cooling)\nIn a pot, combine sugar and water. Bring to a boil, then simmer for about 15 minutes until it slightly thickens. Stir in the lemon juice, remove from heat, and let it cool completely to room temperature. \n\n2. Prepare the Kadayıf\nPlace the fresh kadayıf in a large bowl. Shred the strands into small pieces (about 1cm). Pour the melted butter over them and massage with your hands until every strand is evenly coated. \n\n3. Prepare the Pan\nMix a tablespoon of softened butter with the grape molasses. Generously grease the bottom of your künefe pan or a non-stick skillet with this mixture (the molasses gives it that deep golden color). \n\n4. Assembly\nPress half of the buttered kadayıf into the pan. Use the bottom of a glass to press it down very firmly until it's compact.\nSpread the crumbled or sliced cheese evenly over the dough, leaving a small margin around the edges to prevent leaking.\nCover with the remaining kadayıf and press down again firmly to seal. \n\n5. The Stovetop Cooking (Crucial Step)\nPlace the pan over medium-low heat on the smallest burner. Rotate the pan constantly to ensure even browning. Cook for about 5–10 minutes until the bottom is deep golden and crispy. \n\n6. The Flip\nPlace a flat plate or another greased pan over the top and carefully flip the künefe. Slide it back into the pan and cook the second side for another 5 minutes until equally crispy. \n\n7. Final Touch\nWhile the künefe is sizzling hot, immediately pour the cold syrup all over it. It will hiss as it absorbs the sweetness. Garnish with a mountain of ground pistachios. \n\nPro Tip\nPour obtenir le fameux fromage \"filant\", servez immédiatement ! Le contraste entre le sirop froid et la pâte brûlante est le secret pour garder le kadayıf bien croquant."
+    }
+  ]
+}
