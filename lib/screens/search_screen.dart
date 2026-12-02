@@ -2,12 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:gastronome/theme/app_theme.dart';
 import 'package:gastronome/screens/dish_detail_screen.dart';
-
-import 'package:gastronome/data/pastries_data.dart';
-import 'package:gastronome/data/traditional_meals_data.dart';
-import 'package:gastronome/data/salty_dishes_data.dart';
-import 'package:gastronome/data/sweet_dishes_data.dart';
-// Note: spicy_dishes_data.dart is empty, so skipping it.
+import 'package:gastronome/data/recipe_repository.dart';
+import 'package:gastronome/models/recipe.dart';
 
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
@@ -18,13 +14,8 @@ class SearchScreen extends StatefulWidget {
 
 class _SearchScreenState extends State<SearchScreen> {
   final TextEditingController _searchController = TextEditingController();
-  List<Map<String, String>> _searchResults = [];
+  List<Recipe> _searchResults = [];
   bool _hasSearched = false;
-
-  final List<String> _allCountries = const [
-    "Morocco", "France", "Italy", "Japan", "USA", "Spain",
-    "Turkey", "India", "Lebanon", "Mexico", "China", "Canada"
-  ];
 
   void _performSearch(String query) {
     if (query.trim().isEmpty) {
@@ -35,36 +26,8 @@ class _SearchScreenState extends State<SearchScreen> {
       return;
     }
 
-    final lowerQuery = query.toLowerCase();
-    List<Map<String, String>> results = [];
-
-    // Helper to search a specific data source
-    void searchInSource(List<Map<String, String>> Function(String) getDishes, String sourceName) {
-      for (var country in _allCountries) {
-        final dishes = getDishes(country);
-        for (var dish in dishes) {
-          if (dish["name"] != null && dish["name"]!.toLowerCase().contains(lowerQuery)) {
-            // Create a copy to avoid modifying original or add metadata if needed
-            results.add({
-              "name": dish["name"]!,
-              "desc": dish["desc"] ?? "",
-              "image": dish["image"] ?? "",
-              "fullRecipe": dish["fullRecipe"] ?? "",
-              "country": country,
-              "category": sourceName,
-            });
-          }
-        }
-      }
-    }
-
-    searchInSource(PastriesData.getDishes, "Pastries");
-    searchInSource(TraditionalMealsData.getDishes, "Traditional Meals");
-    searchInSource(SaltyDishesData.getDishes, "Salty Dishes");
-    searchInSource(SweetDishesData.getDishes, "Sweet Dishes");
-
     setState(() {
-      _searchResults = results;
+      _searchResults = RecipeRepository.instance.search(query);
       _hasSearched = true;
     });
   }
@@ -152,20 +115,22 @@ class _SearchScreenState extends State<SearchScreen> {
                     itemBuilder: (context, index) {
                       final dish = _searchResults[index];
                       return SearchResultCard(
-                        name: dish["name"]!,
-                        description: dish["desc"]!,
-                        country: dish["country"]!,
-                        category: dish["category"]!,
-                        imagePath: dish["image"],
+                        name: dish.name,
+                        description: dish.desc,
+                        country: dish.country,
+                        category: dish.category,
+                        imagePath: dish.image,
                         onTap: () {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
                               builder: (context) => DishDetailScreen(
-                                title: dish["name"]!, 
-                                description: dish["desc"]!,
-                                imagePath: dish["image"],
-                                recipeDetails: dish["fullRecipe"] ?? "Recipe details available.",
+                                title: dish.name,
+                                description: dish.desc,
+                                imagePath: dish.image,
+                                recipeDetails: dish.fullRecipe.isNotEmpty
+                                    ? dish.fullRecipe
+                                    : "Recipe details available.",
                               ),
                             ),
                           );

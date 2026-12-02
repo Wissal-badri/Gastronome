@@ -2,10 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:gastronome/theme/app_theme.dart';
 import 'package:gastronome/screens/country_screen.dart';
-import 'package:gastronome/data/pastries_data.dart';
-import 'package:gastronome/data/traditional_meals_data.dart';
-import 'package:gastronome/data/salty_dishes_data.dart';
-import 'package:gastronome/data/sweet_dishes_data.dart';
+import 'package:gastronome/data/recipe_repository.dart';
 
 class CategoryScreen extends StatelessWidget {
   final String categoryName;
@@ -17,48 +14,10 @@ class CategoryScreen extends StatelessWidget {
     required this.categoryId,
   });
 
-  // Updated List with Morocco first
-  final List<String> countries = const [
-    "Morocco", "France", "Italy", "Japan", "USA", "Spain",
-    "Turkey", "India", "Lebanon", "Mexico", "China", "Canada", "Portugal", "England"
-  ];
-
-  // Helper to get flag emoji
-  String getCountryFlag(String country) {
-    const flags = {
-      "Morocco": "🇲🇦",
-      "France": "🇫🇷",
-      "Italy": "🇮🇹",
-      "Japan": "🇯🇵",
-      "USA": "🇺🇸",
-      "Spain": "🇪🇸",
-      "Turkey": "🇹🇷",
-      "India": "🇮🇳",
-      "Lebanon": "🇱🇧",
-      "Mexico": "🇲🇽",
-      "China": "🇨🇳",
-      "Canada": "🇨🇦",
-      "Portugal": "🇵🇹",
-      "England": "🇬🇧",
-    };
-    return flags[country] ?? "🏳️";
-  }
-
-  int _getRecipeCount(String country, String category) {
-    if (category == "Pastries") {
-      return PastriesData.getDishes(country).length;
-    } else if (category == "Traditional Meals") {
-      return TraditionalMealsData.getDishes(country).length;
-    } else if (category == "Salty Dishes") {
-      return SaltyDishesData.getDishes(country).length;
-    } else if (category == "Sweet Dishes") {
-      return SweetDishesData.getDishes(country).length;
-    }
-    return 0;
-  }
-
   @override
   Widget build(BuildContext context) {
+    final countries = RecipeRepository.countries;
+
     return Scaffold(
       appBar: AppBar(
         title: Text(
@@ -81,20 +40,23 @@ class CategoryScreen extends StatelessWidget {
         itemCount: countries.length,
         itemBuilder: (context, index) {
           final country = countries[index];
-          final displayTitle = "$country $categoryName"; 
-          final count = _getRecipeCount(country, categoryName);
-          
+          final displayTitle = "${country.name} $categoryName";
+          final count = RecipeRepository.instance.getCount(
+            country.name,
+            categoryName,
+          );
+
           return CountryCard(
             title: displayTitle,
-            countryName: country,
+            countryName: country.name,
             recipeCount: count,
-            flagEmoji: getCountryFlag(country),
+            flagEmoji: country.flag,
             onTap: () {
               Navigator.push(
                 context,
                 MaterialPageRoute(
                   builder: (context) => CountryScreen(
-                    countryName: country,
+                    countryName: country.name,
                     categoryName: categoryName,
                   ),
                 ),

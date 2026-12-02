@@ -2,13 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:gastronome/theme/app_theme.dart';
 import 'package:gastronome/screens/dish_detail_screen.dart';
-
-import 'package:gastronome/data/pastries_data.dart';
-import 'package:gastronome/data/traditional_meals_data.dart';
-import 'package:gastronome/data/salty_dishes_data.dart';
-import 'package:gastronome/data/sweet_dishes_data.dart';
-
-
+import 'package:gastronome/data/recipe_repository.dart';
 
 class CountryScreen extends StatelessWidget {
   final String countryName;
@@ -22,24 +16,10 @@ class CountryScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Mock Data logic
-    List<Map<String, String>> dishes = [];
-    
-    // Specific Logic using separated Data files
-    if (categoryName == "Pastries") {
-      dishes = PastriesData.getDishes(countryName);
-    } else if (categoryName == "Traditional Meals") {
-      dishes = TraditionalMealsData.getDishes(countryName);
-    } else if (categoryName == "Salty Dishes") {
-      dishes = SaltyDishesData.getDishes(countryName);
-    } else if (categoryName == "Sweet Dishes") {
-      dishes = SweetDishesData.getDishes(countryName);
-    } else {
-       dishes = [
-        {"name": "Coming Soon", "desc": "More delicious recipes on the way!"},
-      ];
-    } 
-
+    final dishes = RecipeRepository.instance.getRecipes(
+      countryName,
+      categoryName,
+    );
 
     return Scaffold(
       appBar: AppBar(
@@ -53,31 +33,68 @@ class CountryScreen extends StatelessWidget {
         ),
         iconTheme: const IconThemeData(color: AppTheme.deepCharcoal),
       ),
-      body: ListView.builder(
-        padding: const EdgeInsets.all(20),
-        itemCount: dishes.length,
-        itemBuilder: (context, index) {
-          final dish = dishes[index];
-          return DishCard(
-            name: dish["name"]!,
-            description: dish["desc"]!,
-            imagePath: dish["image"],
-            onTap: () {
-               Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => DishDetailScreen(
-                    title: dish["name"]!, 
-                    description: dish["desc"]!,
-                    imagePath: dish["image"],
-                    recipeDetails: dish["fullRecipe"] ?? "Recipe details coming soon...",
-                  ),
+      body: dishes.isEmpty
+          ? Center(
+              child: Padding(
+                padding: const EdgeInsets.all(32),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(
+                      Icons.restaurant_menu,
+                      size: 56,
+                      color: AppTheme.champagneGold.withOpacity(0.7),
+                    ),
+                    const SizedBox(height: 16),
+                    Text(
+                      "Coming Soon",
+                      style: GoogleFonts.playfairDisplay(
+                        fontSize: 26,
+                        fontWeight: FontWeight.bold,
+                        fontStyle: FontStyle.italic,
+                        color: AppTheme.deepCharcoal,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      "We are working on adding delicious $categoryName for $countryName!",
+                      textAlign: TextAlign.center,
+                      style: GoogleFonts.lato(
+                        fontSize: 15,
+                        color: AppTheme.richEspresso.withOpacity(0.75),
+                      ),
+                    ),
+                  ],
                 ),
-              );
-            },
-          );
-        },
-      ),
+              ),
+            )
+          : ListView.builder(
+              padding: const EdgeInsets.all(20),
+              itemCount: dishes.length,
+              itemBuilder: (context, index) {
+                final dish = dishes[index];
+                return DishCard(
+                  name: dish.name,
+                  description: dish.desc,
+                  imagePath: dish.image,
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => DishDetailScreen(
+                          title: dish.name,
+                          description: dish.desc,
+                          imagePath: dish.image,
+                          recipeDetails: dish.fullRecipe.isNotEmpty
+                              ? dish.fullRecipe
+                              : "Recipe details coming soon...",
+                        ),
+                      ),
+                    );
+                  },
+                );
+              },
+            ),
     );
   }
 }
@@ -128,12 +145,12 @@ class DishCard extends StatelessWidget {
                     topLeft: Radius.circular(20),
                     bottomLeft: Radius.circular(20),
                   ),
-                  image: imagePath != null ? DecorationImage(
+                  image: imagePath != null && imagePath!.isNotEmpty ? DecorationImage(
                     image: AssetImage(imagePath!),
                     fit: BoxFit.cover,
                   ) : null,
                 ),
-                child: imagePath == null 
+                child: (imagePath == null || imagePath!.isEmpty)
                   ? const Icon(Icons.restaurant, color: Colors.white24, size: 40)
                   : null,
               ),

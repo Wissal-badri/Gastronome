@@ -35,14 +35,14 @@ class DishDetailScreen extends StatelessWidget {
               width: double.infinity,
               decoration: BoxDecoration(
                 color: AppTheme.richEspresso,
-                image: imagePath != null 
+                image: imagePath != null && imagePath!.isNotEmpty
                     ? DecorationImage(
                         image: AssetImage(imagePath!),
                         fit: BoxFit.cover,
                       )
                     : null,
               ),
-              child: imagePath == null 
+              child: (imagePath == null || imagePath!.isEmpty)
                   ? const Center(child: Icon(Icons.restaurant, size: 60, color: Colors.white24))
                   : null,
             ),

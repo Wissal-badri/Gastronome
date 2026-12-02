@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:gastronome/data/recipe_repository.dart';
 import 'package:gastronome/theme/app_theme.dart';
 import 'package:gastronome/screens/home_screen.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await RecipeRepository.instance.init();
   runApp(const GastronomeApp());
 }
 
