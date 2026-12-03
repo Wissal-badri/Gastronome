@@ -1,8 +1,8 @@
 # 📖 Gastronôme — Plan complet du livre de recettes
 
 **Objectif : 357 recettes** sur **14 pays** et **5 catégories**  
-- ✅ Déjà dans l'app : **137**  
-- ⬜ À ajouter : **220**
+- ✅ Déjà dans l'app : **159**  
+- ⬜ À ajouter : **198**
 
 > Légende : `- [x]` = déjà implémentée · `- [ ]` = à rechercher et implémenter.  
 > Les recettes **Arroz Doce** et **Bola de Berlim** n'ont toujours pas d'image.
@@ -192,41 +192,41 @@
 ### Traditional Meals (8)
 - [x] Beef Shoyu Ramen
 - [x] Classic Beef Udon (Niku Udon)
-- [ ] Sushi (Maki & Nigiri)
-- [ ] Chicken Teriyaki
-- [ ] Tonkatsu
-- [ ] Japanese Curry Rice (Kare Raisu)
-- [ ] Oyakodon
-- [ ] Okonomiyaki
+- [x] Sushi (Maki & Nigiri)
+- [x] Chicken Teriyaki
+- [x] Tonkatsu
+- [x] Japanese Curry Rice (Kare Raisu)
+- [x] Oyakodon
+- [x] Okonomiyaki
 
 ### Salty Dishes (8)
 - [x] Miso Soup
 - [x] Grilled Chicken Yakitori
 - [x] Salmon Onigiri
-- [ ] Gyoza
-- [ ] Takoyaki
-- [ ] Tamagoyaki
-- [ ] Chicken Karaage
-- [ ] Tempura
+- [x] Gyoza
+- [x] Takoyaki
+- [x] Tamagoyaki
+- [x] Chicken Karaage
+- [x] Tempura
 
 ### Sweet Dishes (6)
 - [x] Ichigo Daifuku
 - [x] Soufflé Cheesecake
-- [ ] Dorayaki
-- [ ] Mitarashi Dango
-- [ ] Purin (Japanese Custard Pudding)
-- [ ] Matcha Ice Cream
+- [x] Dorayaki
+- [x] Mitarashi Dango
+- [x] Purin (Japanese Custard Pudding)
+- [x] Matcha Ice Cream
 
 ### Pastries (4)
-- [ ] Melon Pan
-- [ ] Taiyaki
-- [ ] Castella Cake
-- [ ] Matcha Swiss Roll
+- [x] Melon Pan
+- [x] Taiyaki
+- [x] Castella Cake
+- [x] Matcha Swiss Roll
 
 ### Spicy Dishes (3)
-- [ ] Tantanmen (Spicy Sesame Ramen)
-- [ ] Spicy Tuna Roll
-- [ ] Mentaiko Udon
+- [x] Tantanmen (Spicy Sesame Ramen)
+- [x] Spicy Tuna Roll
+- [x] Mentaiko Udon
 
 ---
 
