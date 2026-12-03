@@ -1,8 +1,8 @@
 # 📖 Gastronôme — Plan complet du livre de recettes
 
 **Objectif : 357 recettes** sur **14 pays** et **5 catégories**  
-- ✅ Déjà dans l'app : **182**  
-- ⬜ À ajouter : **175**
+- ✅ Déjà dans l'app : **200**  
+- ⬜ À ajouter : **157**
 
 > Légende : `- [x]` = déjà implémentée · `- [ ]` = à rechercher et implémenter.  
 > Les recettes **Arroz Doce** et **Bola de Berlim** n'ont toujours pas d'image.
@@ -279,36 +279,36 @@
 ## 🇵🇹 Portugal — 22 recettes
 
 ### Traditional Meals (5)
-- [ ] Bacalhau à Brás
-- [ ] Bacalhau com Natas
-- [ ] Francesinha
-- [ ] Arroz de Marisco
-- [ ] Cozido à Portuguesa
+- [x] Bacalhau à Brás
+- [x] Bacalhau com Natas
+- [x] Francesinha
+- [x] Arroz de Marisco
+- [x] Cozido à Portuguesa
 
 ### Salty Dishes (4)
-- [ ] Caldo Verde
-- [ ] Pastéis de Bacalhau
-- [ ] Sardinhas Assadas
-- [ ] Bifana
+- [x] Caldo Verde
+- [x] Pastéis de Bacalhau
+- [x] Sardinhas Assadas
+- [x] Bifana
 
 ### Sweet Dishes (6)
 - [x] Pastel de Belém
 - [x] Pastel de Nata
 - [x] Arroz Doce
 - [x] Bola de Berlim
-- [ ] Serradura
-- [ ] Baba de Camelo
+- [x] Serradura
+- [x] Baba de Camelo
 
 ### Pastries (4)
-- [ ] Bolo Rei
-- [ ] Pão de Ló
-- [ ] Queijadas de Sintra
-- [ ] Travesseiros de Sintra
+- [x] Bolo Rei
+- [x] Pão de Ló
+- [x] Queijadas de Sintra
+- [x] Travesseiros de Sintra
 
 ### Spicy Dishes (3)
-- [ ] Frango Piri-Piri
-- [ ] Gambas Piri-Piri
-- [ ] Chouriço Assado
+- [x] Frango Piri-Piri
+- [x] Gambas Piri-Piri
+- [x] Chouriço Assado
 
 ---
 
