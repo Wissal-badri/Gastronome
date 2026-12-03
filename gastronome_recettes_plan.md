@@ -1,8 +1,8 @@
 # 📖 Gastronôme — Plan complet du livre de recettes
 
 **Objectif : 357 recettes** sur **14 pays** et **5 catégories**  
-- ✅ Déjà dans l'app : **159**  
-- ⬜ À ajouter : **198**
+- ✅ Déjà dans l'app : **182**  
+- ⬜ À ajouter : **175**
 
 > Légende : `- [x]` = déjà implémentée · `- [ ]` = à rechercher et implémenter.  
 > Les recettes **Arroz Doce** et **Bola de Berlim** n'ont toujours pas d'image.
@@ -239,40 +239,40 @@
 - [x] Mac & Cheese
 - [x] Meatloaf
 - [x] BBQ Ribs
-- [ ] Philly Cheesesteak
-- [ ] Texas Beef Brisket
-- [ ] Roast Turkey with Stuffing
-- [ ] Chicken Pot Pie
-- [ ] Shrimp & Grits
+- [x] Philly Cheesesteak
+- [x] Texas Beef Brisket
+- [x] Roast Turkey with Stuffing
+- [x] Chicken Pot Pie
+- [x] Shrimp & Grits
 
 ### Salty Dishes (4)
-- [ ] New England Clam Chowder
-- [ ] Cobb Salad
-- [ ] Southern Cornbread
-- [ ] Deviled Eggs
+- [x] New England Clam Chowder
+- [x] Cobb Salad
+- [x] Southern Cornbread
+- [x] Deviled Eggs
 
 ### Sweet Dishes (7)
 - [x] Fluffy Pancakes
 - [x] Cinnamon Rolls
 - [x] New York Roll
-- [ ] New York Cheesecake
-- [ ] Banana Pudding
-- [ ] Key Lime Pie
-- [ ] Strawberry Shortcake
+- [x] New York Cheesecake
+- [x] Banana Pudding
+- [x] Key Lime Pie
+- [x] Strawberry Shortcake
 
 ### Pastries (6)
-- [ ] Apple Pie
-- [ ] Pecan Pie
-- [ ] Chocolate Chip Cookies
-- [ ] Fudge Brownies
-- [ ] Glazed Doughnuts
-- [ ] Blueberry Muffins
+- [x] Apple Pie
+- [x] Pecan Pie
+- [x] Chocolate Chip Cookies
+- [x] Fudge Brownies
+- [x] Glazed Doughnuts
+- [x] Blueberry Muffins
 
 ### Spicy Dishes (4)
-- [ ] Buffalo Wings
-- [ ] Nashville Hot Chicken
-- [ ] Chili con Carne
-- [ ] Cajun Jambalaya
+- [x] Buffalo Wings
+- [x] Nashville Hot Chicken
+- [x] Chili con Carne
+- [x] Cajun Jambalaya
 
 ---
 
