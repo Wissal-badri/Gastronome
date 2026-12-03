@@ -1,8 +1,8 @@
 # 📖 Gastronôme — Plan complet du livre de recettes
 
 **Objectif : 357 recettes** sur **14 pays** et **5 catégories**  
-- ✅ Déjà dans l'app : **73**  
-- ⬜ À ajouter : **284**
+- ✅ Déjà dans l'app : **95**  
+- ⬜ À ajouter : **262**
 
 > Légende : `- [x]` = déjà implémentée · `- [ ]` = à rechercher et implémenter.  
 > Les recettes **Arroz Doce** et **Bola de Berlim** n'ont toujours pas d'image.
@@ -41,27 +41,27 @@
 - [x] Rfissa
 - [x] Hargma
 - [x] Tanjia Marrakchia
-- [ ] Chicken Pastilla (Bastilla au poulet)
-- [ ] Seffa Medfouna
-- [ ] Mrouzia
-- [ ] Kefta Mkaouara (Kefta & Egg Tagine)
-- [ ] Mechoui (Slow-Roasted Lamb)
-- [ ] Couscous Tfaya
+- [x] Chicken Pastilla (Bastilla au poulet)
+- [x] Seffa Medfouna
+- [x] Mrouzia
+- [x] Kefta Mkaouara (Kefta & Egg Tagine)
+- [x] Mechoui (Slow-Roasted Lamb)
+- [x] Couscous Tfaya
 
 ### Salty Dishes (7)
 - [x] Harira
 - [x] Zaalouk
-- [ ] Bissara
-- [ ] Taktouka
-- [ ] Kefta Briouats
-- [ ] Maakouda (Potato Fritters)
-- [ ] Moroccan Carrot Salad
+- [x] Bissara
+- [x] Taktouka
+- [x] Kefta Briouats
+- [x] Maakouda (Potato Fritters)
+- [x] Moroccan Carrot Salad
 
 ### Sweet Dishes (4)
-- [ ] Roz bel Hlib (Moroccan Rice Pudding)
-- [ ] Orange Salad with Cinnamon
-- [ ] Honey Almond Briouats
-- [ ] Sfenj (Moroccan Doughnuts)
+- [x] Roz bel Hlib (Moroccan Rice Pudding)
+- [x] Orange Salad with Cinnamon
+- [x] Honey Almond Briouats
+- [x] Sfenj (Moroccan Doughnuts)
 
 ### Pastries (9)
 - [x] M'hencha
@@ -69,15 +69,15 @@
 - [x] Ghriba
 - [x] Sellou
 - [x] Feqqas
-- [ ] Kaab el Ghzal (Gazelle Horns)
-- [ ] Msemen
-- [ ] Baghrir
-- [ ] Harcha
+- [x] Kaab el Ghzal (Gazelle Horns)
+- [x] Msemen
+- [x] Baghrir
+- [x] Harcha
 
 ### Spicy Dishes (3)
-- [ ] Merguez with Harissa
-- [ ] Babbouche (Spicy Snail Soup)
-- [ ] Hout Mchermel (Spicy Chermoula Fish)
+- [x] Merguez with Harissa
+- [x] Babbouche (Spicy Snail Soup)
+- [x] Hout Mchermel (Spicy Chermoula Fish)
 
 ---
 

@@ -9,7 +9,7 @@ void main() {
 
     final repo = RecipeRepository.instance;
     expect(repo.isInitialized, isTrue);
-    expect(repo.allRecipes.length, greaterThanOrEqualTo(73));
+    expect(repo.allRecipes.length, greaterThanOrEqualTo(95));
 
     for (final recipe in repo.allRecipes) {
       expect(recipe.name, isNotEmpty);
@@ -23,8 +23,14 @@ void main() {
       expect(recipe.fullRecipe, isNotEmpty);
     }
 
-    // Spot checks across countries & categories
-    expect(repo.getCount('Morocco', 'Traditional Meals'), 7);
+    // Morocco complete (36 recipes across all 5 categories)
+    expect(repo.getCount('Morocco', 'Traditional Meals'), 13);
+    expect(repo.getCount('Morocco', 'Salty Dishes'), 7);
+    expect(repo.getCount('Morocco', 'Sweet Dishes'), 4);
+    expect(repo.getCount('Morocco', 'Pastries'), 9);
+    expect(repo.getCount('Morocco', 'Spicy Dishes'), 3);
+
+    // Spot checks across other countries
     expect(repo.getCount('France', 'Pastries'), 6);
     expect(repo.getCount('Portugal', 'Sweet Dishes'), 4);
     expect(repo.getCount('Spain', 'Traditional Meals'), 0);
