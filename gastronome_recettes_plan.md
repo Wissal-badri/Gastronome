@@ -1,8 +1,8 @@
 # 📖 Gastronôme — Plan complet du livre de recettes
 
 **Objectif : 357 recettes** sur **14 pays** et **5 catégories**  
-- ✅ Déjà dans l'app : **95**  
-- ⬜ À ajouter : **262**
+- ✅ Déjà dans l'app : **137**  
+- ⬜ À ajouter : **220**
 
 > Légende : `- [x]` = déjà implémentée · `- [ ]` = à rechercher et implémenter.  
 > Les recettes **Arroz Doce** et **Bola de Berlim** n'ont toujours pas d'image.
@@ -90,31 +90,31 @@
 - [x] Gratin Dauphinois
 - [x] Foie Gras
 - [x] Cassoulet
-- [ ] Coq au Vin
-- [ ] Blanquette de Veau
-- [ ] Hachis Parmentier
-- [ ] Pot-au-Feu
-- [ ] Tartiflette
+- [x] Coq au Vin
+- [x] Blanquette de Veau
+- [x] Hachis Parmentier
+- [x] Pot-au-Feu
+- [x] Tartiflette
 
 ### Salty Dishes (9)
 - [x] French Onion Soup
 - [x] Croque Monsieur
 - [x] Quiche Lorraine
 - [x] Salers Beef
-- [ ] Salade Niçoise
-- [ ] Gougères
-- [ ] Soupe au Pistou
-- [ ] Œufs Mimosa
-- [ ] Pissaladière
+- [x] Salade Niçoise
+- [x] Gougères
+- [x] Soupe au Pistou
+- [x] Œufs Mimosa
+- [x] Pissaladière
 
 ### Sweet Dishes (7)
 - [x] Crème Brûlée
 - [x] Crêpes
 - [x] Almond Financiers
-- [ ] Mousse au Chocolat
-- [ ] Clafoutis aux Cerises
-- [ ] Île Flottante
-- [ ] Profiteroles
+- [x] Mousse au Chocolat
+- [x] Clafoutis aux Cerises
+- [x] Île Flottante
+- [x] Profiteroles
 
 ### Pastries (12)
 - [x] Chocolate Éclair
@@ -123,17 +123,17 @@
 - [x] Macaron
 - [x] Strawberry Charlotte
 - [x] Paris-Brest
-- [ ] Mille-feuille
-- [ ] Pain au Chocolat
-- [ ] Madeleines
-- [ ] Canelés de Bordeaux
-- [ ] Tarte Tatin
-- [ ] Tarte au Citron Meringuée
+- [x] Mille-feuille
+- [x] Pain au Chocolat
+- [x] Madeleines
+- [x] Canelés de Bordeaux
+- [x] Tarte Tatin
+- [x] Tarte au Citron Meringuée
 
 ### Spicy Dishes (3)
-- [ ] Poulet Basquaise (piment d'Espelette)
-- [ ] Axoa de Veau
-- [ ] Piperade Basquaise
+- [x] Poulet Basquaise (piment d'Espelette)
+- [x] Axoa de Veau
+- [x] Piperade Basquaise
 
 ---
 
@@ -145,27 +145,27 @@
 - [x] Chicken Alfredo
 - [x] Pizza Margherita
 - [x] Lasagna alla Bolognese
-- [ ] Spaghetti Carbonara
-- [ ] Osso Buco alla Milanese
-- [ ] Saltimbocca alla Romana
-- [ ] Gnocchi alla Sorrentina
-- [ ] Cacio e Pepe
+- [x] Spaghetti Carbonara
+- [x] Osso Buco alla Milanese
+- [x] Saltimbocca alla Romana
+- [x] Gnocchi alla Sorrentina
+- [x] Cacio e Pepe
 
 ### Salty Dishes (6)
 - [x] Antipasti & Bruschetta
 - [x] Lemon Risotto
-- [ ] Minestrone
-- [ ] Insalata Caprese
-- [ ] Arancini
-- [ ] Focaccia Genovese
+- [x] Minestrone
+- [x] Insalata Caprese
+- [x] Arancini
+- [x] Focaccia Genovese
 
 ### Sweet Dishes (6)
 - [x] Panna Cotta
 - [x] Strudel
-- [ ] Affogato
-- [ ] Pistachio Gelato
-- [ ] Zabaglione
-- [ ] Semifreddo
+- [x] Affogato
+- [x] Pistachio Gelato
+- [x] Zabaglione
+- [x] Semifreddo
 
 ### Pastries (10)
 - [x] Cannoli
@@ -176,14 +176,14 @@
 - [x] Zeppole
 - [x] Panettone
 - [x] Crostata
-- [ ] Cantucci (Biscotti di Prato)
-- [ ] Torta Caprese
+- [x] Cantucci (Biscotti di Prato)
+- [x] Torta Caprese
 
 ### Spicy Dishes (4)
-- [ ] Penne all'Arrabbiata
-- [ ] Spaghetti Aglio, Olio e Peperoncino
-- [ ] Pizza alla Diavola
-- [ ] Shrimp Fra Diavolo
+- [x] Penne all'Arrabbiata
+- [x] Spaghetti Aglio, Olio e Peperoncino
+- [x] Pizza alla Diavola
+- [x] Shrimp Fra Diavolo
 
 ---
 
