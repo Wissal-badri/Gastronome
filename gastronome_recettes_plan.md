@@ -1,8 +1,8 @@
 # 📖 Gastronôme — Plan complet du livre de recettes
 
 **Objectif : 357 recettes** sur **14 pays** et **5 catégories**  
-- ✅ Déjà dans l'app : **200**  
-- ⬜ À ajouter : **157**
+- ✅ Déjà dans l'app : **213**  
+- ⬜ À ajouter : **144**
 
 > Légende : `- [x]` = déjà implémentée · `- [ ]` = à rechercher et implémenter.  
 > Les recettes **Arroz Doce** et **Bola de Berlim** n'ont toujours pas d'image.
@@ -315,26 +315,26 @@
 ## 🇨🇦 Canada — 14 recettes
 
 ### Traditional Meals (4)
-- [ ] Poutine
-- [ ] Pâté Chinois
-- [ ] Maple-Glazed Salmon
-- [ ] Montreal Smoked Meat Sandwich
+- [x] Poutine
+- [x] Pâté Chinois
+- [x] Maple-Glazed Salmon
+- [x] Montreal Smoked Meat Sandwich
 
 ### Salty Dishes (4)
 - [x] Beef Meat Pie
-- [ ] Québec Split Pea Soup
-- [ ] Bannock
-- [ ] Fèves au Lard (Maple Baked Beans)
+- [x] Québec Split Pea Soup
+- [x] Bannock
+- [x] Fèves au Lard (Maple Baked Beans)
 
 ### Sweet Dishes (3)
-- [ ] Pouding Chômeur
-- [ ] Tire d'Érable (Maple Taffy on Snow)
-- [ ] Nanaimo Bars
+- [x] Pouding Chômeur
+- [x] Tire d'Érable (Maple Taffy on Snow)
+- [x] Nanaimo Bars
 
 ### Pastries (3)
-- [ ] Butter Tarts
-- [ ] Tarte au Sucre
-- [ ] Date Squares
+- [x] Butter Tarts
+- [x] Tarte au Sucre
+- [x] Date Squares
 
 ### Spicy Dishes (0)
 - *Aucune recette traditionnelle épicée retenue pour ce pays.*
